@@ -2,6 +2,8 @@
 
 An interactive web map for exploring carbon storage, environmental deprivation, environmental deprivation quartiles (Q1 - Q4), and poteneial tree-planting sites across Edinburgh's greenspaces.
 
+Web Link: https://www.geos.ed.ac.uk/~s2948916/
+
 ## Project Overview
 
 Urban trees and public greenspaces do more than add greenery-they store and help offset environmental pressures in neighborhoods that face higher deprivation. This project brings carbon stock and environmental deprivation data together on an interactive map so planners, community groups, and reviewers can explore where greenspace exists today, see where environmental need is highest, and sketch out potential planting plots.
