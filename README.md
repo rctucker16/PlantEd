@@ -1,6 +1,6 @@
-# PlantEd Website
+# PlantEd 
 
-An interactive web map for exploring carbon storage, environmental deprivation, environmental deprivation quartiles (Q1 - Q4), and poteneial tree-planting sites across Edinburgh's greenspaces.
+An interactive website for exploring carbon storage, environmental deprivation, environmental deprivation quartiles (Q1 - Q4), and poteneial tree-planting sites across Edinburgh's greenspaces.
 
 Web Link: https://www.geos.ed.ac.uk/~s2948916/
 
