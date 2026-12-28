@@ -18,7 +18,7 @@ The application is build as a self-contained single-page Webpage ('index.html') 
 
 -**Proposed Planting Zones Planner**: Filter deprivation and carbon quartiles with sliders, find overlapping priority areas with Turf.js, draw and name custom planting polygons, and estimate carbon storage ('91 Mg C/ha x Area (ha) x Density (%)').
 
--**Automatic Static Fallback**: Queries '/api
+-**Automatic Static Fallback**: Queries '/api' endpoints first when connected to a live backend and automatically falls back to local static GeoJSON snapshots ('./data/carbon_quartiles.json' and './data/ed_quartiles.json') if no database connection is avaliable. 
 
 
 
